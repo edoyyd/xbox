@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+}
+
+
+.oll {
+    background-image: url("./xbox.jpg");
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+        width: 100%;
+    height: 180%;
+    margin: auto;
+
+
+}
+#lol {
+    width: 160px;
+    height: 140px;
+    
+    
+    position: static;
+    
+    
+}
+
+.top-mn {
+  
+ display: flex;
+  justify-content: center;
+  padding-bottom: 700px;
+  margin-top: -300;
+
+
+}
+
+.salfa {
+    width: 500px;
+    height: 1000px;
+    
+    margin: 100px;
+    
+}
+
+.salfa h1 {
+    font-size: 81px;
+    color: #04b2c9;
+}
+
+.salfa p {
+    color: white;
+    font-size: 30px;
+}
+
+.salfa2 {
+     width: 500px;
+    height: 1000px;
+    background-color: #000000;
+    margin: 100px;
+    margin-left: 2000px;
+    margin-bottom: 1000px;
+    position: relative;
+top: -1120px;
+font-size: 45px;
+    color: #04b2c9;
+}
+
+.salfa2 p {
+    color: white;
+    font-size: 40px;
+}
+
+.a5r {
+   width: 2000px;
+    height: 500px;
+    background-color: #000000;
+    margin: -650px auto 10px auto; 
+    position: relative;
+    z-index: 10;
+}
+
+.a5r h1 {
+    font-size: 30px;
+    color: #04b2c9;
+}
+
+.a5r p {
+    font-size: 20px;
+    color: white;
+}
